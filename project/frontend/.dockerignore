@@ -1,0 +1,11 @@
+# Dependencias locales (se instalan dentro de la imagen)
+node_modules
+
+# Build local (se genera dentro de la imagen)
+dist
+
+# Metadata local que no se necesita en build docker
+.git
+
+# Logs locales de npm
+npm-debug.log

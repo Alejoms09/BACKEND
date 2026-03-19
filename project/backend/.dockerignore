@@ -1,0 +1,9 @@
+# Archivos de compilacion local de Maven
+target
+
+# Metadata local de repositorio y editor
+.git
+.idea
+
+# Archivo de ayuda local que no se usa en el contenedor
+HELP.md
